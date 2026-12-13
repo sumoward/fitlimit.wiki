@@ -12,6 +12,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — Compression engines (`imageCompressor`, `gifCompressor`, `videoCompressor`), binary-search solver, recipe parser, and Mermaid pipeline diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Presets (Discord, GitHub, Slack, Email), typed recipes, Side Panel batch queue, permissions, and privacy guarantees
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Binary-search byte-budget solvers, local WebCodecs/GIF pipelines, and testing media compression in-browser
+
 ## What Was Explored Here
 
 - Fitting media to strict byte budgets using a binary-search quality/dimension solver (`src/engine/solver.ts`)
